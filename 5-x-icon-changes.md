@@ -1,3 +1,605 @@
+## Pack Icon Changes 5.3.2 => 5.4.0
+### New icons (438)
+- Batter_0Clock
+- Battery_0
+- Battery_10
+- Battery_100
+- Battery_100Clock
+- Battery_10Bluetooth
+- Battery_20
+- Battery_20Bluetooth
+- Battery_30
+- Battery_30Bluetooth
+- Battery_40
+- Battery_40Bluetooth
+- Battery_50
+- Battery_50Bluetooth
+- Battery_60
+- Battery_60Bluetooth
+- Battery_70
+- Battery_70Bluetooth
+- Battery_80
+- Battery_80Bluetooth
+- Battery_90
+- Battery_90Bluetooth
+- BatteryBluetooth_100
+- BatteryCharging_10
+- BatteryCharging_100
+- BatteryCharging_20
+- BatteryCharging_30
+- BatteryCharging_40
+- BatteryCharging_50
+- BatteryCharging_60
+- BatteryCharging_70
+- BatteryCharging_80
+- BatteryCharging_90
+- BatteryChargingWireless_0
+- BatteryChargingWireless_10
+- BatteryChargingWireless_100
+- BatteryChargingWireless_20
+- BatteryChargingWireless_30
+- BatteryChargingWireless_40
+- BatteryChargingWireless_50
+- BatteryChargingWireless_60
+- BatteryChargingWireless_70
+- BatteryChargingWireless_80
+- BatteryChargingWireless_90
+- Brightness_1
+- Brightness_2
+- Brightness_3
+- Brightness_4
+- Brightness_5
+- Brightness_6
+- Brightness_7
+- Car_2Plus
+- Car_3Plus
+- Cash_100, Money_100
+- Chip_32Bit, Cpu_32Bit
+- Chip_64Bit, Cpu_64Bit
+- CircleSlice_1
+- CircleSlice_2
+- CircleSlice_3
+- CircleSlice_4
+- CircleSlice_5
+- CircleSlice_6
+- CircleSlice_7
+- CircleSlice_8
+- Counting_1, TallyMark_1
+- Counting_2, TallyMark_2
+- Counting_3, TallyMark_3
+- Counting_4, TallyMark_4
+- Counting_5, TallyMark_5
+- Crop_5_4
+- Dice_1, Die_1
+- Dice_1Outline
+- Dice_2, Die_2
+- Dice_2Outline
+- Dice_3, Die_3
+- Dice_3Outline
+- Dice_4, Die_4
+- Dice_4Outline
+- Dice_5, Die_5
+- Dice_5Outline
+- Dice_6, Die_6
+- Dice_6Outline
+- EvPlugCcsCombo_1
+- EvPlugCcsCombo_2
+- FanSpeed_1
+- FanSpeed_2
+- FanSpeed_3
+- FastForward_10
+- FastForward_15
+- FastForward_30
+- FastForward_45
+- FastForward_5
+- FastForward_60
+- Filter_1, Number_1BoxMultipleOutline, Numeric_1BoxesOutline, Numeric_1BoxMultipleOutline
+- Filter_2, Number_2BoxMultipleOutline, Numeric_2BoxesOutline, Numeric_2BoxMultipleOutline
+- Filter_3, Number_3BoxMultipleOutline, Numeric_3BoxesOutline, Numeric_3BoxMultipleOutline
+- Filter_4, Number_4BoxMultipleOutline, Numeric_4BoxesOutline, Numeric_4BoxMultipleOutline
+- Filter_5, Number_5BoxMultipleOutline, Numeric_5BoxesOutline, Numeric_5BoxMultipleOutline
+- Filter_6, Number_6BoxMultipleOutline, Numeric_6BoxesOutline, Numeric_6BoxMultipleOutline
+- Filter_7, Number_7BoxMultipleOutline, Numeric_7BoxesOutline, Numeric_7BoxMultipleOutline
+- Filter_8, Number_8BoxMultipleOutline, Numeric_8BoxesOutline, Numeric_8BoxMultipleOutline
+- Filter_9, Number_9BoxMultipleOutline, Numeric_9BoxesOutline, Numeric_9BoxMultipleOutline
+- Filter_9Plus, Number_9PlusBoxMultipleOutline, Numeric_9PlusBoxesOutline, Numeric_9PlusBoxMultipleOutline
+- FormatHeader_1, FormatHeading_1
+- FormatHeader_2, FormatHeading_2
+- FormatHeader_3, FormatHeading_3
+- FormatHeader_4, FormatHeading_4
+- FormatHeader_5, FormatHeading_5
+- FormatHeader_6, FormatHeading_6
+- FormatRotate_90, Rotate_90DegreesCcw
+- HexagonSlice_1
+- HexagonSlice_2
+- HexagonSlice_3
+- HexagonSlice_4
+- HexagonSlice_5
+- HexagonSlice_6
+- HomeFloor_0, HouseFloor_0
+- HomeFloor_1, HouseFloor_1
+- HomeFloor_2, HouseFloor_2
+- HomeFloor_3, HouseFloor_3
+- HomeFloorMinus_1, HomeFloorNegative_1, HouseFloorMinus_1, HouseFloorNegative_1
+- Hours_12
+- Hours_24
+- Image_360, Picture_360
+- Image_360Outline, Picture_360Outline
+- LightbulbDimmer_10, LightbulbOn_10
+- LightbulbDimmer_100
+- LightbulbDimmer_20, LightbulbOn_20
+- LightbulbDimmer_30, LightbulbOn_30
+- LightbulbDimmer_40, LightbulbOn_40
+- LightbulbDimmer_50, LightbulbOn_50
+- LightbulbDimmer_60, LightbulbOn_60
+- LightbulbDimmer_70, LightbulbOn_70
+- LightbulbDimmer_80, LightbulbOn_80
+- LightbulbDimmer_90, LightbulbOn_90
+- Looks_3, Number_3Box, Numeric_3Box
+- Looks_4, Number_4Box, Numeric_4Box
+- Looks_5, Number_5Box, Numeric_5Box
+- Looks_6, Number_6Box, Numeric_6Box
+- MicrosoftDynamics_365
+- NetworkStrength_0
+- NetworkStrength_1
+- NetworkStrength_1Alert, NetworkStrength_1Warning
+- NetworkStrength_2
+- NetworkStrength_2Alert, NetworkStrength_2Warning
+- NetworkStrength_3
+- NetworkStrength_3Alert, NetworkStrength_3Warning
+- NetworkStrength_4
+- NetworkStrength_4Alert, NetworkStrength_4Warning
+- NetworkStrength_4Cog, NetworkStrength_4Settings
+- Number_0, Numeric_0
+- Number_0Box, Numeric_0Box
+- Number_0BoxMultipleOutline, Numeric_0BoxesOutline, Numeric_0BoxMultipleOutline
+- Number_0BoxOutline, Numeric_0BoxOutline
+- Number_0Circle, Numeric_0Circle
+- Number_0CircleOutline, Numeric_0CircleOutline
+- Number_1, Numeric_1
+- Number_1Box, Numeric_1Box
+- Number_1BoxOutline, Numeric_1BoxOutline
+- Number_1Circle, Numeric_1Circle
+- Number_1CircleOutline, Numeric_1CircleOutline
+- Number_2, Numeric_2
+- Number_2Box, Numeric_2Box
+- Number_2BoxOutline, Numeric_2BoxOutline
+- Number_2Circle, Numeric_2Circle
+- Number_2CircleOutline, Numeric_2CircleOutline
+- Number_3, Numeric_3
+- Number_3BoxOutline, Numeric_3BoxOutline
+- Number_3Circle, Numeric_3Circle
+- Number_3CircleOutline, Numeric_3CircleOutline
+- Number_4, Numeric_4
+- Number_4BoxOutline, Numeric_4BoxOutline
+- Number_4Circle, Numeric_4Circle
+- Number_4CircleOutline, Numeric_4CircleOutline
+- Number_5, Numeric_5
+- Number_5BoxOutline, Numeric_5BoxOutline
+- Number_5Circle, Numeric_5Circle
+- Number_5CircleOutline, Numeric_5CircleOutline
+- Number_6, Numeric_6
+- Number_6BoxOutline, Numeric_6BoxOutline
+- Number_6Circle, Numeric_6Circle
+- Number_6CircleOutline, Numeric_6CircleOutline
+- Number_7, Numeric_7
+- Number_7Box, Numeric_7Box
+- Number_7BoxOutline, Numeric_7BoxOutline
+- Number_7Circle, Numeric_7Circle
+- Number_7CircleOutline, Numeric_7CircleOutline
+- Number_8, Numeric_8
+- Number_8Box, Numeric_8Box
+- Number_8BoxOutline, Numeric_8BoxOutline
+- Number_8Circle, Numeric_8Circle
+- Number_8CircleOutline, Numeric_8CircleOutline
+- Number_9, Numeric_9
+- Number_9Box, Numeric_9Box
+- Number_9BoxOutline, Numeric_9BoxOutline
+- Number_9Circle, Numeric_9Circle
+- Number_9CircleOutline, Numeric_9CircleOutline
+- Number_9PlusBox, Numeric_9PlusBox
+- Number_9PlusBoxOutline, Numeric_9PlusBoxOutline
+- Number_9PlusCircle, Numeric_9PlusCircle
+- Number_9PlusCircleOutline, Numeric_9PlusCircleOutline
+- Numeric_0BoxMultiple
+- Numeric_10
+- Numeric_10Box
+- Numeric_10BoxMultiple
+- Numeric_10BoxMultipleOutline
+- Numeric_10BoxOutline
+- Numeric_10Circle
+- Numeric_10CircleOutline
+- Numeric_1BoxMultiple
+- Numeric_2BoxMultiple
+- Numeric_3BoxMultiple
+- Numeric_4BoxMultiple
+- Numeric_5BoxMultiple
+- Numeric_6BoxMultiple
+- Numeric_7BoxMultiple
+- Numeric_8BoxMultiple
+- Numeric_9BoxMultiple
+- Numeric_9Plus
+- Numeric_9PlusBoxMultiple
+- NumericNegative_1
+- NumericPositive_1
+- Panorama_360
+- Panorama_360Outline
+- Printer_3d
+- Printer_3dNozzle
+- Printer_3dNozzleAlert
+- Printer_3dNozzleAlertOutline
+- Printer_3dNozzleHeat
+- Printer_3dNozzleHeatOutline
+- Printer_3dNozzleOff
+- Printer_3dNozzleOffOutline
+- Printer_3dNozzleOutline
+- Printer_3dOff
+- Rewind_10
+- Rewind_15
+- Rewind_30
+- Rewind_45
+- Rewind_5
+- Rewind_60
+- RomanNumeral_1
+- RomanNumeral_10
+- RomanNumeral_2
+- RomanNumeral_3
+- RomanNumeral_4
+- RomanNumeral_5
+- RomanNumeral_6
+- RomanNumeral_7
+- RomanNumeral_8
+- RomanNumeral_9
+- Rotate_360
+- Rotate_3d
+- Rotate_3dVariant
+- Shop_24Hour, Store_24Hour
+- Signal_2g
+- Signal_3g
+- Signal_4g
+- Signal_5g
+- SignalCellular_0
+- SignalCellular_1
+- SignalCellular_2
+- SignalCellular_3
+- SocialDistance_2Meters
+- SocialDistance_6Feet
+- StepBackward_2
+- StepForward_2
+- SurroundSound_2_0
+- SurroundSound_2_1
+- SurroundSound_3_1
+- SurroundSound_5_1
+- SurroundSound_5_1_2
+- SurroundSound_7_1
+- Timer_10
+- Timer_3
+- Video_2d
+- Video_3d
+- Video_3dOff
+- Video_3dVariant
+- Video_4kBox
+- WifiStrength_0
+- WifiStrength_0Alert, WifiStrength_0Warning
+- WifiStrength_0Lock
+- WifiStrength_1
+- WifiStrength_1Alert, WifiStrength_1Warning
+- WifiStrength_1Lock
+- WifiStrength_1LockOpen
+- WifiStrength_2
+- WifiStrength_2Alert, WifiStrength_2Warning
+- WifiStrength_2Lock
+- WifiStrength_2LockOpen
+- WifiStrength_3
+- WifiStrength_3Alert, WifiStrength_3Warning
+- WifiStrength_3Lock
+- WifiStrength_3LockOpen
+- WifiStrength_4
+- WifiStrength_4Alert, WifiStrength_4Warning
+- WifiStrength_4Lock
+- WifiStrength_4LockOpen
+### Icons with visual changes (0)
+_None_
+### Removed icons (438)
+- Batter0Clock
+- Battery0
+- Battery10
+- Battery100
+- Battery100Clock
+- Battery10Bluetooth
+- Battery20
+- Battery20Bluetooth
+- Battery30
+- Battery30Bluetooth
+- Battery40
+- Battery40Bluetooth
+- Battery50
+- Battery50Bluetooth
+- Battery60
+- Battery60Bluetooth
+- Battery70
+- Battery70Bluetooth
+- Battery80
+- Battery80Bluetooth
+- Battery90
+- Battery90Bluetooth
+- BatteryBluetooth100
+- BatteryCharging10
+- BatteryCharging100
+- BatteryCharging20
+- BatteryCharging30
+- BatteryCharging40
+- BatteryCharging50
+- BatteryCharging60
+- BatteryCharging70
+- BatteryCharging80
+- BatteryCharging90
+- BatteryChargingWireless0
+- BatteryChargingWireless10
+- BatteryChargingWireless100
+- BatteryChargingWireless20
+- BatteryChargingWireless30
+- BatteryChargingWireless40
+- BatteryChargingWireless50
+- BatteryChargingWireless60
+- BatteryChargingWireless70
+- BatteryChargingWireless80
+- BatteryChargingWireless90
+- Brightness1
+- Brightness2
+- Brightness3
+- Brightness4
+- Brightness5
+- Brightness6
+- Brightness7
+- Car2Plus
+- Car3Plus
+- Cash100, Money100
+- Chip32Bit, Cpu32Bit
+- Chip64Bit, Cpu64Bit
+- CircleSlice1
+- CircleSlice2
+- CircleSlice3
+- CircleSlice4
+- CircleSlice5
+- CircleSlice6
+- CircleSlice7
+- CircleSlice8
+- Counting1, TallyMark1
+- Counting2, TallyMark2
+- Counting3, TallyMark3
+- Counting4, TallyMark4
+- Counting5, TallyMark5
+- Crop54
+- Dice1, Die1
+- Dice1Outline
+- Dice2, Die2
+- Dice2Outline
+- Dice3, Die3
+- Dice3Outline
+- Dice4, Die4
+- Dice4Outline
+- Dice5, Die5
+- Dice5Outline
+- Dice6, Die6
+- Dice6Outline
+- EvPlugCcsCombo1
+- EvPlugCcsCombo2
+- FanSpeed1
+- FanSpeed2
+- FanSpeed3
+- FastForward10
+- FastForward15
+- FastForward30
+- FastForward45
+- FastForward5
+- FastForward60
+- Filter1, Number1BoxMultipleOutline, Numeric1BoxesOutline, Numeric1BoxMultipleOutline
+- Filter2, Number2BoxMultipleOutline, Numeric2BoxesOutline, Numeric2BoxMultipleOutline
+- Filter3, Number3BoxMultipleOutline, Numeric3BoxesOutline, Numeric3BoxMultipleOutline
+- Filter4, Number4BoxMultipleOutline, Numeric4BoxesOutline, Numeric4BoxMultipleOutline
+- Filter5, Number5BoxMultipleOutline, Numeric5BoxesOutline, Numeric5BoxMultipleOutline
+- Filter6, Number6BoxMultipleOutline, Numeric6BoxesOutline, Numeric6BoxMultipleOutline
+- Filter7, Number7BoxMultipleOutline, Numeric7BoxesOutline, Numeric7BoxMultipleOutline
+- Filter8, Number8BoxMultipleOutline, Numeric8BoxesOutline, Numeric8BoxMultipleOutline
+- Filter9, Number9BoxMultipleOutline, Numeric9BoxesOutline, Numeric9BoxMultipleOutline
+- Filter9Plus, Number9PlusBoxMultipleOutline, Numeric9PlusBoxesOutline, Numeric9PlusBoxMultipleOutline
+- FormatHeader1, FormatHeading1
+- FormatHeader2, FormatHeading2
+- FormatHeader3, FormatHeading3
+- FormatHeader4, FormatHeading4
+- FormatHeader5, FormatHeading5
+- FormatHeader6, FormatHeading6
+- FormatRotate90, Rotate90DegreesCcw
+- HexagonSlice1
+- HexagonSlice2
+- HexagonSlice3
+- HexagonSlice4
+- HexagonSlice5
+- HexagonSlice6
+- HomeFloor0, HouseFloor0
+- HomeFloor1, HouseFloor1
+- HomeFloor2, HouseFloor2
+- HomeFloor3, HouseFloor3
+- HomeFloorMinus1, HomeFloorNegative1, HouseFloorMinus1, HouseFloorNegative1
+- Hours12
+- Hours24
+- Image360, Picture360
+- Image360Outline, Picture360Outline
+- LightbulbDimmer10, LightbulbOn10
+- LightbulbDimmer100
+- LightbulbDimmer20, LightbulbOn20
+- LightbulbDimmer30, LightbulbOn30
+- LightbulbDimmer40, LightbulbOn40
+- LightbulbDimmer50, LightbulbOn50
+- LightbulbDimmer60, LightbulbOn60
+- LightbulbDimmer70, LightbulbOn70
+- LightbulbDimmer80, LightbulbOn80
+- LightbulbDimmer90, LightbulbOn90
+- Looks3, Number3Box, Numeric3Box
+- Looks4, Number4Box, Numeric4Box
+- Looks5, Number5Box, Numeric5Box
+- Looks6, Number6Box, Numeric6Box
+- MicrosoftDynamics365
+- NetworkStrength0
+- NetworkStrength1
+- NetworkStrength1Alert, NetworkStrength1Warning
+- NetworkStrength2
+- NetworkStrength2Alert, NetworkStrength2Warning
+- NetworkStrength3
+- NetworkStrength3Alert, NetworkStrength3Warning
+- NetworkStrength4
+- NetworkStrength4Alert, NetworkStrength4Warning
+- NetworkStrength4Cog, NetworkStrength4Settings
+- Number0, Numeric0
+- Number0Box, Numeric0Box
+- Number0BoxMultipleOutline, Numeric0BoxesOutline, Numeric0BoxMultipleOutline
+- Number0BoxOutline, Numeric0BoxOutline
+- Number0Circle, Numeric0Circle
+- Number0CircleOutline, Numeric0CircleOutline
+- Number1, Numeric1
+- Number1Box, Numeric1Box
+- Number1BoxOutline, Numeric1BoxOutline
+- Number1Circle, Numeric1Circle
+- Number1CircleOutline, Numeric1CircleOutline
+- Number2, Numeric2
+- Number2Box, Numeric2Box
+- Number2BoxOutline, Numeric2BoxOutline
+- Number2Circle, Numeric2Circle
+- Number2CircleOutline, Numeric2CircleOutline
+- Number3, Numeric3
+- Number3BoxOutline, Numeric3BoxOutline
+- Number3Circle, Numeric3Circle
+- Number3CircleOutline, Numeric3CircleOutline
+- Number4, Numeric4
+- Number4BoxOutline, Numeric4BoxOutline
+- Number4Circle, Numeric4Circle
+- Number4CircleOutline, Numeric4CircleOutline
+- Number5, Numeric5
+- Number5BoxOutline, Numeric5BoxOutline
+- Number5Circle, Numeric5Circle
+- Number5CircleOutline, Numeric5CircleOutline
+- Number6, Numeric6
+- Number6BoxOutline, Numeric6BoxOutline
+- Number6Circle, Numeric6Circle
+- Number6CircleOutline, Numeric6CircleOutline
+- Number7, Numeric7
+- Number7Box, Numeric7Box
+- Number7BoxOutline, Numeric7BoxOutline
+- Number7Circle, Numeric7Circle
+- Number7CircleOutline, Numeric7CircleOutline
+- Number8, Numeric8
+- Number8Box, Numeric8Box
+- Number8BoxOutline, Numeric8BoxOutline
+- Number8Circle, Numeric8Circle
+- Number8CircleOutline, Numeric8CircleOutline
+- Number9, Numeric9
+- Number9Box, Numeric9Box
+- Number9BoxOutline, Numeric9BoxOutline
+- Number9Circle, Numeric9Circle
+- Number9CircleOutline, Numeric9CircleOutline
+- Number9PlusBox, Numeric9PlusBox
+- Number9PlusBoxOutline, Numeric9PlusBoxOutline
+- Number9PlusCircle, Numeric9PlusCircle
+- Number9PlusCircleOutline, Numeric9PlusCircleOutline
+- Numeric0BoxMultiple
+- Numeric10
+- Numeric10Box
+- Numeric10BoxMultiple
+- Numeric10BoxMultipleOutline
+- Numeric10BoxOutline
+- Numeric10Circle
+- Numeric10CircleOutline
+- Numeric1BoxMultiple
+- Numeric2BoxMultiple
+- Numeric3BoxMultiple
+- Numeric4BoxMultiple
+- Numeric5BoxMultiple
+- Numeric6BoxMultiple
+- Numeric7BoxMultiple
+- Numeric8BoxMultiple
+- Numeric9BoxMultiple
+- Numeric9Plus
+- Numeric9PlusBoxMultiple
+- NumericNegative1
+- NumericPositive1
+- Panorama360
+- Panorama360Outline
+- Printer3d
+- Printer3dNozzle
+- Printer3dNozzleAlert
+- Printer3dNozzleAlertOutline
+- Printer3dNozzleHeat
+- Printer3dNozzleHeatOutline
+- Printer3dNozzleOff
+- Printer3dNozzleOffOutline
+- Printer3dNozzleOutline
+- Printer3dOff
+- Rewind10
+- Rewind15
+- Rewind30
+- Rewind45
+- Rewind5
+- Rewind60
+- RomanNumeral1
+- RomanNumeral10
+- RomanNumeral2
+- RomanNumeral3
+- RomanNumeral4
+- RomanNumeral5
+- RomanNumeral6
+- RomanNumeral7
+- RomanNumeral8
+- RomanNumeral9
+- Rotate360
+- Rotate3d
+- Rotate3dVariant
+- Shop24Hour, Store24Hour
+- Signal2g
+- Signal3g
+- Signal4g
+- Signal5g
+- SignalCellular0
+- SignalCellular1
+- SignalCellular2
+- SignalCellular3
+- SocialDistance2Meters
+- SocialDistance6Feet
+- StepBackward2
+- StepForward2
+- SurroundSound20
+- SurroundSound21
+- SurroundSound31
+- SurroundSound51
+- SurroundSound512
+- SurroundSound71
+- Timer10
+- Timer3
+- Video2d
+- Video3d
+- Video3dOff
+- Video3dVariant
+- Video4kBox
+- WifiStrength0
+- WifiStrength0Alert, WifiStrength0Warning
+- WifiStrength0Lock
+- WifiStrength1
+- WifiStrength1Alert, WifiStrength1Warning
+- WifiStrength1Lock
+- WifiStrength1LockOpen
+- WifiStrength2
+- WifiStrength2Alert, WifiStrength2Warning
+- WifiStrength2Lock
+- WifiStrength2LockOpen
+- WifiStrength3
+- WifiStrength3Alert, WifiStrength3Warning
+- WifiStrength3Lock
+- WifiStrength3LockOpen
+- WifiStrength4
+- WifiStrength4Alert, WifiStrength4Warning
+- WifiStrength4Lock
+- WifiStrength4LockOpen
+
 ## Pack Icon Changes 5.3.1 => 5.3.2
 ### New icons (0)
 _None_
